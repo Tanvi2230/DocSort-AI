@@ -1,0 +1,10 @@
+venv/
+frontend/node_modules/
+__pycache__/
+*.pyc
+.env
+google_client_secret.json
+token.json
+tokens/
+.DS_Store
+storage/Documents/
